@@ -1,0 +1,19 @@
+# dependencies
+node_modules
+
+# environment files
+.env
+.env.local
+
+# build files
+dist
+build
+
+# logs
+*.log
+
+# mac files
+.DS_Store
+
+# local database/json data
+memberships.json
